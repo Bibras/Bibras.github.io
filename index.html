@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Muhammad Ahmed Waqas — Sustainability Scientist | LCA · Carbon Accounting · Risk Assessment</title>
+<meta name="description" content="Postdoctoral researcher at DTU Sustain working at the intersection of Life Cycle Assessment, soil and carbon science, and EU sustainability policy. Open to collaborations, Horizon Europe consortia, and industry projects.">
+<meta name="keywords" content="Life Cycle Assessment researcher, LCA scientist Denmark, soil carbon sequestration, absolute sustainability assessment, Safe and Sustainable by Design, Horizon Europe LCA partner, circular bioeconomy, biogenic carbon accounting, DTU Sustain">
+<meta property="og:title" content="Dr. Muhammad Ahmed Waqas — Sustainability Scientist (LCA · Soil & Carbon)">
+<meta property="og:description" content="Connecting soil and carbon science to Life Cycle Assessment and EU policy — building the evidence that makes agri-food and bio-based systems genuinely sustainable.">
+<meta property="og:type" content="profile">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#163C30;
+    --green-2:#1F5544;
+    --green-soft:#2E7D63;
+    --mist:#EAF1ED;
+    --bg:#F8F9F6;
+    --bg-2:#FFFFFF;
+    --ink:#16201C;
+    --muted:#56635C;
+    --muted-2:#7B867F;
+    --accent:#C9821F;
+    --accent-soft:#E6A94B;
+    --card:#FFFFFF;
+    --line:#E2E6DF;
+    --line-soft:#EDF0EA;
+    --ring:rgba(46,125,99,.35);
+    --maxw:1140px;
+    --shadow-sm:0 1px 2px rgba(22,60,48,.04),0 2px 8px rgba(22,60,48,.05);
+    --shadow-md:0 12px 34px rgba(22,60,48,.10);
+    --shadow-lg:0 24px 60px rgba(22,60,48,.16);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:84px}
+  body{
+    font-family:'Inter',system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,h4{font-family:'Crimson Pro',Georgia,serif;line-height:1.12;color:var(--green);letter-spacing:-.01em}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+  section{padding:96px 0;position:relative}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:'Inter',sans-serif;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:18px}
+  .eyebrow::before{content:'';width:26px;height:1.5px;background:var(--accent);display:inline-block}
+  .lead{font-size:1.14rem;color:var(--muted);max-width:780px;line-height:1.7}
+
+  /* SCROLL PROGRESS */
+  .progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--green-soft),var(--accent));z-index:120;transition:width .1s linear}
+
+  /* NAV */
+  nav{position:sticky;top:0;z-index:100;background:rgba(248,249,246,.82);backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s,background .3s}
+  nav.scrolled{border-bottom-color:var(--line);box-shadow:0 4px 20px rgba(22,60,48,.05)}
+  .nav-inner{max-width:var(--maxw);margin:0 auto;padding:15px 28px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .brand{font-family:'Crimson Pro',serif;font-weight:700;color:var(--green);font-size:1.22rem;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+  .brand .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);flex:none}
+  .nav-links{display:flex;gap:6px;align-items:center}
+  .nav-links a{color:var(--ink);font-weight:500;font-size:.9rem;padding:8px 13px;border-radius:8px;transition:background .2s,color .2s}
+  .nav-links a:hover{color:var(--green);background:var(--mist);text-decoration:none}
+  .nav-cta{background:var(--green) !important;color:#fff !important;padding:9px 18px !important;border-radius:9px;font-weight:600;font-size:.9rem;margin-left:8px;transition:transform .2s,box-shadow .2s,background .2s !important}
+  .nav-cta:hover{background:var(--green-2) !important;text-decoration:none;transform:translateY(-1px);box-shadow:var(--shadow-md)}
+  .menu-toggle{display:none;background:none;border:0;font-size:1.5rem;color:var(--green);cursor:pointer;padding:4px 8px}
+
+  /* HERO */
+  .hero{position:relative;background:linear-gradient(150deg,#10342A 0%,var(--green) 42%,var(--green-2) 100%);color:#fff;padding:120px 0 0;overflow:hidden}
+  .hero::before{content:'';position:absolute;top:-30%;right:-12%;width:680px;height:680px;border-radius:50%;background:radial-gradient(circle,rgba(46,125,99,.55),transparent 62%);filter:blur(20px);pointer-events:none}
+  .hero::after{content:'';position:absolute;bottom:-40%;left:-10%;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(201,130,31,.20),transparent 60%);pointer-events:none}
+  .hero .wrap{position:relative;z-index:2}
+  .hero h1,.hero h3{color:#fff}
+  .hero-grid{display:grid;grid-template-columns:1.45fr .75fr;gap:56px;align-items:center}
+  .hero .eyebrow{color:var(--accent-soft)}
+  .hero .eyebrow::before{background:var(--accent-soft)}
+  .hero h1{font-size:3.65rem;margin-bottom:14px;letter-spacing:-.02em;font-weight:600}
+  .hero h3{font-size:1.28rem;font-weight:500;color:#CDE3DA;margin-bottom:14px;font-family:'Inter',sans-serif;line-height:1.45}
+  .hero .role{display:inline-block;font-size:.92rem;color:#BFE0D2;margin-bottom:24px;font-weight:500;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:7px 15px;border-radius:30px}
+  .hero p.intro{font-size:1.16rem;color:#E5EFEA;max-width:620px;margin-bottom:34px;line-height:1.72}
+  .btn-row{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:14px 26px;border-radius:11px;font-weight:600;font-size:.96rem;cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,border-color .2s;font-family:'Inter',sans-serif}
+  .btn svg{width:17px;height:17px}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:#b3731a;text-decoration:none;transform:translateY(-2px);box-shadow:0 14px 30px rgba(201,130,31,.32)}
+  .btn-ghost{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.32)}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px)}
+  .btn-dark{background:var(--green);color:#fff}
+  .btn-dark:hover{background:var(--green-2);text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow-md)}
+
+  .portrait-card{position:relative}
+  .portrait{aspect-ratio:1;border-radius:22px;background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.2);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#A9CDBF;font-size:.84rem;padding:24px;font-family:'Inter',sans-serif;backdrop-filter:blur(6px)}
+  .portrait .ph-ring{width:70px;height:70px;border-radius:50%;border:2px dashed rgba(169,205,191,.5);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+  .portrait .ph-ring svg{width:30px;height:30px;stroke:#A9CDBF}
+  .badge-float{position:absolute;bottom:-16px;left:-16px;background:#fff;color:var(--green);border-radius:14px;padding:12px 16px;box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:10px;font-size:.82rem;font-weight:600}
+  .badge-float .pin{width:34px;height:34px;border-radius:10px;background:var(--mist);display:flex;align-items:center;justify-content:center;flex:none}
+  .badge-float .pin svg{width:18px;height:18px;stroke:var(--green-soft)}
+  .badge-float small{display:block;color:var(--muted-2);font-weight:500;font-size:.72rem}
+
+  /* TRUST / STATS */
+  .trust-bar{position:relative;z-index:2;background:rgba(8,28,22,.55);border-top:1px solid rgba(255,255,255,.1);margin-top:72px;backdrop-filter:blur(4px)}
+  .trust-inner{max-width:var(--maxw);margin:0 auto;padding:26px 28px;display:grid;grid-template-columns:repeat(6,1fr);gap:18px;text-align:center}
+  .stat .n{font-family:'Crimson Pro',serif;font-size:1.9rem;font-weight:700;color:#fff;line-height:1}
+  .stat .n b{color:var(--accent-soft);font-weight:700}
+  .stat .l{color:#A9CDBF;font-size:.78rem;font-weight:500;margin-top:6px;letter-spacing:.02em}
+
+  /* SECTION HEADERS */
+  .sec-head{max-width:780px;margin-bottom:52px}
+  .sec-head h2{font-size:2.5rem;margin-bottom:14px;font-weight:600}
+  .alt{background:var(--bg-2)}
+
+  /* ABOUT */
+  .about-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:52px;align-items:start}
+  .about-grid p{margin-bottom:18px;color:var(--muted);font-size:1.04rem}
+  .about-grid p strong{color:var(--ink);font-weight:600}
+  .about-grid em{color:var(--green-soft);font-style:italic}
+  .factcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px;box-shadow:var(--shadow-sm);position:sticky;top:96px}
+  .factcard h4{font-size:1.34rem;margin-bottom:18px;color:var(--green);display:flex;align-items:center;gap:9px}
+  .factcard h4 svg{width:20px;height:20px;stroke:var(--accent)}
+  .factcard ul{list-style:none}
+  .factcard li{padding:11px 0;border-bottom:1px solid var(--line-soft);font-size:.92rem;color:var(--muted);display:flex;gap:10px}
+  .factcard li:last-child{border-bottom:0}
+  .factcard li .k{color:var(--accent);font-weight:700;flex:none;min-width:78px;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;padding-top:3px}
+  .factcard li b{color:var(--ink);font-weight:600}
+
+  /* THEMES */
+  .theme-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+  .theme{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px;transition:transform .3s cubic-bezier(.2,.7,.3,1),box-shadow .3s,border-color .3s;position:relative;overflow:hidden}
+  .alt .theme{background:var(--bg)}
+  .theme::before{content:'';position:absolute;top:0;left:0;width:100%;height:3px;background:linear-gradient(90deg,var(--green-soft),var(--accent));transform:scaleX(0);transform-origin:left;transition:transform .35s}
+  .theme:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:transparent}
+  .theme:hover::before{transform:scaleX(1)}
+  .theme .ticon{width:46px;height:46px;border-radius:13px;background:var(--mist);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+  .theme .ticon svg{width:23px;height:23px;stroke:var(--green-soft);fill:none;stroke-width:1.7}
+  .theme .num{font-family:'Inter',sans-serif;font-weight:700;color:var(--accent);font-size:.74rem;letter-spacing:.12em}
+  .theme h3{font-size:1.42rem;margin:6px 0 8px;font-weight:600}
+  .theme .hook{font-style:italic;color:var(--green-soft);font-size:.96rem;margin-bottom:14px;font-family:'Crimson Pro',serif;font-size:1.08rem}
+  .theme ul{padding-left:18px;color:var(--muted);font-size:.92rem}
+  .theme li{margin-bottom:8px}
+
+  /* PUBLICATIONS */
+  .pub-group{margin-bottom:40px}
+  .pub-group h4{font-size:1.28rem;color:var(--green);margin-bottom:18px;display:flex;align-items:center;gap:11px;font-weight:600}
+  .pub-group h4 .gd{flex:1;height:1px;background:var(--line)}
+  .pub-group h4 .gn{background:var(--mist);color:var(--green-soft);font-family:'Inter',sans-serif;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 11px;border-radius:30px}
+  .pub{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--green-soft);border-radius:13px;padding:18px 22px;margin-bottom:13px;font-size:.95rem;color:var(--muted);transition:transform .25s,box-shadow .25s,border-left-color .25s}
+  .alt .pub{background:var(--bg)}
+  .pub:hover{transform:translateX(5px);box-shadow:var(--shadow-sm);border-left-color:var(--accent)}
+  .pub .venue{color:var(--green);font-weight:600;font-style:italic}
+  .pub a{font-size:.86rem;word-break:break-word}
+  .pub .tag{display:inline-block;background:#FBEAD0;color:#9a5e10;font-size:.7rem;font-weight:700;padding:3px 10px;border-radius:20px;margin-left:6px;letter-spacing:.03em;vertical-align:middle}
+
+  /* PROJECTS TABLE */
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:var(--card);box-shadow:var(--shadow-sm)}
+  table{width:100%;border-collapse:collapse;min-width:680px}
+  th,td{text-align:left;padding:16px 22px;border-bottom:1px solid var(--line-soft);font-size:.93rem}
+  th{background:var(--green);color:#fff;font-family:'Inter',sans-serif;font-weight:600;font-size:.76rem;letter-spacing:.08em;text-transform:uppercase}
+  th:first-child{border-top-left-radius:0}
+  tbody tr{transition:background .2s}
+  tbody tr:hover{background:var(--mist)}
+  tr:last-child td{border-bottom:0}
+  td b{color:var(--green);font-weight:700}
+  .role-pi{display:inline-block;color:#9a5e10;background:#FBEAD0;font-weight:700;font-size:.78rem;padding:3px 11px;border-radius:30px}
+  .role-rs{display:inline-block;color:var(--green-soft);background:var(--mist);font-weight:600;font-size:.78rem;padding:3px 11px;border-radius:30px}
+  .grant-note{margin-top:24px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;color:var(--muted);font-size:.96rem;display:flex;gap:16px;align-items:flex-start;box-shadow:var(--shadow-sm)}
+  .grant-note .gi{width:42px;height:42px;border-radius:12px;background:var(--mist);display:flex;align-items:center;justify-content:center;flex:none}
+  .grant-note .gi svg{width:21px;height:21px;stroke:var(--green-soft)}
+  .grant-note b{color:var(--ink)}
+
+  /* COLLABORATE */
+  .collab{background:linear-gradient(150deg,var(--green) 0%,#10342A 100%);color:#fff;position:relative;overflow:hidden}
+  .collab::after{content:'';position:absolute;top:-20%;left:-8%;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(46,125,99,.4),transparent 62%);pointer-events:none}
+  .collab .wrap{position:relative;z-index:2}
+  .collab h2,.collab h3,.collab h4{color:#fff}
+  .collab .eyebrow{color:var(--accent-soft)}
+  .collab .eyebrow::before{background:var(--accent-soft)}
+  .collab .lead{color:#E5EFEA}
+  .collab-cols{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin:40px 0}
+  .collab-cols h4{font-size:1.28rem;margin-bottom:18px;color:var(--accent-soft);font-weight:600}
+  .collab-cols ul{list-style:none}
+  .collab-cols li{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.13);color:#E5EFEA;font-size:.97rem;display:flex;gap:11px;align-items:flex-start}
+  .collab-cols li:last-child{border-bottom:0}
+  .collab-cols li svg{width:18px;height:18px;stroke:var(--accent-soft);flex:none;margin-top:3px}
+  .theme-chips{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 0}
+  .chip{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.22);border-radius:30px;padding:9px 16px;font-size:.86rem;color:#fff;font-weight:500;transition:background .2s,transform .2s}
+  .chip:hover{background:rgba(255,255,255,.16);transform:translateY(-2px)}
+  .collab .why{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:26px;margin-bottom:32px;color:#E5EFEA;display:flex;gap:16px;align-items:flex-start}
+  .collab .why svg{width:26px;height:26px;stroke:var(--accent-soft);flex:none}
+  .collab .why b{color:#fff}
+
+  /* CAREER */
+  .career-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px}
+  .timeline{list-style:none}
+  .timeline li{position:relative;padding-left:30px;padding-bottom:26px;border-left:2px solid var(--line);margin-left:6px}
+  .timeline li:last-child{border-left-color:transparent;padding-bottom:0}
+  .timeline li::before{content:'';position:absolute;left:-8px;top:3px;width:14px;height:14px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--bg)}
+  .alt .timeline li::before{box-shadow:0 0 0 4px var(--bg-2)}
+  .timeline .yr{font-family:'Inter',sans-serif;font-weight:700;color:var(--accent);font-size:.76rem;letter-spacing:.04em;text-transform:uppercase}
+  .timeline .ti{font-family:'Crimson Pro',serif;font-weight:600;color:var(--green);font-size:1.15rem;display:block;margin:2px 0 1px}
+  .timeline .pl{color:var(--muted);font-size:.92rem}
+  .block h4{margin:0 0 16px;font-size:1.28rem;font-weight:600;display:flex;align-items:center;gap:9px}
+  .block h4 svg{width:20px;height:20px;stroke:var(--accent)}
+  .block ul{padding-left:18px;color:var(--muted);font-size:.94rem}
+  .block li{margin-bottom:9px}
+  .block li b{color:var(--ink)}
+
+  /* INDUSTRY */
+  .ind-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:8px}
+  .ind-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:32px;box-shadow:var(--shadow-sm);transition:transform .3s,box-shadow .3s}
+  .alt .ind-card{background:var(--bg)}
+  .ind-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
+  .ind-card h4{margin-bottom:18px;font-size:1.32rem;font-weight:600;display:flex;align-items:center;gap:10px}
+  .ind-card h4 .ii{width:42px;height:42px;border-radius:12px;background:var(--mist);display:flex;align-items:center;justify-content:center;flex:none}
+  .ind-card h4 .ii svg{width:21px;height:21px;stroke:var(--green-soft)}
+  .ind-card ul{padding-left:18px;color:var(--muted);font-size:.94rem}
+  .ind-card li{margin-bottom:11px}
+  .ind-card li b{color:var(--ink)}
+
+  /* SKILLS */
+  .skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+  .skill-cluster{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:var(--shadow-sm);transition:transform .3s,box-shadow .3s}
+  .skill-cluster:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}
+  .skill-cluster h4{font-size:1.1rem;margin-bottom:14px;display:flex;align-items:center;gap:9px;font-weight:600}
+  .skill-cluster h4 svg{width:18px;height:18px;stroke:var(--accent)}
+  .pills{display:flex;flex-wrap:wrap;gap:8px}
+  .pill{background:var(--bg);border:1px solid var(--line);border-radius:30px;padding:6px 14px;font-size:.83rem;color:var(--ink);font-weight:500;transition:background .2s,border-color .2s,color .2s}
+  .pill:hover{background:var(--green);color:#fff;border-color:var(--green)}
+
+  /* CONTACT */
+  .contact{background:linear-gradient(150deg,#10342A,#0B2A21);color:#fff;text-align:center;position:relative;overflow:hidden}
+  .contact::before{content:'';position:absolute;top:-30%;left:50%;transform:translateX(-50%);width:700px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(46,125,99,.35),transparent 65%);pointer-events:none}
+  .contact .wrap{position:relative;z-index:2}
+  .contact h2{color:#fff;font-size:2.8rem;margin-bottom:16px;font-weight:600;max-width:720px;margin-left:auto;margin-right:auto}
+  .contact p{color:#CDE3DA;max-width:640px;margin:0 auto 32px;font-size:1.12rem}
+  .contact-links{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
+  .contact .meta{color:#7FA395;font-size:.92rem;display:inline-flex;align-items:center;gap:8px}
+  .contact .meta svg{width:16px;height:16px;stroke:#7FA395}
+
+  footer{background:#081C16;color:#6E8C81;text-align:center;padding:30px 28px;font-size:.85rem}
+  footer b{color:#A9CDBF;font-weight:600}
+
+  /* REVEAL ANIMATION */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
+  .reveal.in{opacity:1;transform:none}
+  .reveal.d1{transition-delay:.08s}
+  .reveal.d2{transition-delay:.16s}
+  .reveal.d3{transition-delay:.24s}
+  .reveal.d4{transition-delay:.32s}
+
+  *:focus-visible{outline:3px solid var(--ring);outline-offset:2px;border-radius:4px}
+
+  @media(max-width:920px){
+    .hero-grid,.about-grid,.collab-cols,.career-grid,.ind-grid{grid-template-columns:1fr}
+    .trust-inner{grid-template-columns:repeat(3,1fr);gap:24px 18px}
+    .factcard{position:static}
+    .hero h1{font-size:2.7rem}
+    .portrait-card{max-width:320px}
+    .badge-float{left:0}
+  }
+  @media(max-width:680px){
+    section{padding:68px 0}
+    .wrap{padding:0 20px}
+    .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;gap:0;padding:10px;border-bottom:1px solid var(--line);box-shadow:var(--shadow-md)}
+    .nav-links.open{display:flex}
+    .nav-links a{padding:13px 16px;width:100%;border-radius:9px}
+    .nav-cta{margin-left:0;text-align:center}
+    .menu-toggle{display:block}
+    .hero h1{font-size:2.25rem}
+    .sec-head h2{font-size:2rem}
+    .contact h2{font-size:2.1rem}
+    .trust-inner{grid-template-columns:repeat(2,1fr)}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *{scroll-behavior:auto !important}
+    .reveal{opacity:1 !important;transform:none !important;transition:none !important}
+    .theme:hover,.ind-card:hover,.skill-cluster:hover,.pub:hover,.btn:hover,.chip:hover{transform:none !important}
+  }
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-inner">
+    <span class="brand"><span class="dot"></span>M. A. Waqas, PhD</span>
+    <button class="menu-toggle" aria-label="Toggle menu" onclick="document.getElementById('navlinks').classList.toggle('open')">&#9776;</button>
+    <div class="nav-links" id="navlinks">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#projects">Projects</a>
+      <a href="#collaborate">Collaborate</a>
+      <a href="#industry">Industry</a>
+      <a class="nav-cta" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">Sustainability Science · LCA · Carbon Accounting</div>
+        <h1>Muhammad Ahmed Waqas, PhD</h1>
+        <h3>Life Cycle Assessment · Carbon Accounting · Chemical &amp; Material Risk Assessment</h3>
+        <span class="role">Postdoctoral Researcher · DTU Sustain — Technical University of Denmark</span>
+        <p class="intro">I combine Life Cycle Assessment with biogenic carbon accounting and chemical &amp; material risk assessment — building the evidence that makes agri-food, bio-based, and advanced-material systems genuinely sustainable.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#collaborate">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            Collaborate with me
+          </a>
+          <a class="btn btn-ghost" href="#publications">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            View publications
+          </a>
+        </div>
+      </div>
+      <div class="portrait-card reveal d2">
+        <div class="portrait">
+          <div class="ph-ring">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+          Add headshot here<br>(square, ~600×600px)
+        </div>
+        <div class="badge-float">
+          <span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <span>Copenhagen, Denmark<br><small>DTU Sustain</small></span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="trust-bar">
+    <div class="trust-inner">
+      <div class="stat reveal"><div class="n" data-count="2200" data-prefix="~">~2,200</div><div class="l">Citations</div></div>
+      <div class="stat reveal d1"><div class="n" data-count="23" data-prefix="h-">h-23</div><div class="l">h-index</div></div>
+      <div class="stat reveal d2"><div class="n" data-count="33" data-prefix="i10-">i10-33</div><div class="l">i10-index</div></div>
+      <div class="stat reveal d3"><div class="n" data-count="44" data-suffix="+">44+</div><div class="l">Peer-reviewed papers</div></div>
+      <div class="stat reveal d4"><div class="n" data-count="6">6</div><div class="l">EU projects</div></div>
+      <div class="stat reveal d4"><div class="n">WP6</div><div class="l">Operational lead</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">About</div>
+      <h2>Research Profile</h2>
+    </div>
+    <div class="about-grid">
+      <div class="reveal">
+        <p>I'm a postdoctoral researcher at <strong>DTU Sustain (Technical University of Denmark)</strong>, working at the intersection of agriculture, climate, and sustainability assessment. My work answers a deceptively hard question: <em>how do we prove, rigorously, that a food or bio-based product actually reduces environmental harm?</em></p>
+        <p>I started in the field — running FACE (Free-Air CO₂ Enrichment) experiments and national-scale soil carbon analyses during my PhD in China, where I was <strong>first to report maximum-responsive soil organic carbon levels</strong> for crop production across Chinese climates. I then moved into Life Cycle Assessment and absolute sustainability modeling across Danish and EU research — leading environmental assessments of seaweed biostimulants, agroforestry carbon, and circular agri-food systems.</p>
+        <p>Today I develop methods that <strong>harmonize LCA with risk assessment</strong> under the EU <em>Safe and Sustainable by Design</em> framework, and lead <strong>absolute sustainability assessments of agri-food systems</strong> against planetary boundaries. I move comfortably between the bench, the model, and the policy brief — and I publish across all three.</p>
+      </div>
+      <div class="factcard reveal d1">
+        <h4><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>At a glance</h4>
+        <ul>
+          <li><span class="k">Now</span><span><b>Postdoc, DTU Sustain</b> (2025–)</span></li>
+          <li><span class="k">Based</span><span>Copenhagen, <b>Denmark</b></span></li>
+          <li><span class="k">PhD</span><span>Agriculture Meteorology &amp; Climate Change, CAAS <b>(A+, 995/1100)</b></span></li>
+          <li><span class="k">Metrics</span><span>~2,200 cites · <b>h-23</b> · i10-33</span></li>
+          <li><span class="k">EU</span><span>CheMatSustain, BlueBio, MIXED, PATHWAYS, CIRCASA</span></li>
+          <li><span class="k">Tools</span><span>SimaPro · openLCA · ecoinvent · Agri-footprint · R · Python</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH THEMES -->
+<section id="research" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Research</div>
+      <h2>Research Themes</h2>
+      <p class="lead">Five connected lines of work — from field measurement to policy-ready method.</p>
+    </div>
+    <div class="theme-grid">
+      <div class="theme reveal">
+        <div class="ticon"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></div>
+        <div class="num">THEME 01</div>
+        <h3>Carbon Accounting for Climate Mitigation</h3>
+        <div class="hook">Quantifying carbon that actually counts.</div>
+        <ul>
+          <li>Biogenic carbon accounting &amp; temporary-storage / time-value methods</li>
+          <li>Tree &amp; biomass carbon in LCA — <em>Int. J. LCA</em> (2025)</li>
+          <li>SOC sequestration across practices &amp; climates (national-scale, China)</li>
+        </ul>
+      </div>
+      <div class="theme reveal d1">
+        <div class="ticon"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
+        <div class="num">THEME 02</div>
+        <h3>Life Cycle &amp; Absolute Sustainability Assessment</h3>
+        <div class="hook">From relative footprints to planetary-boundary limits.</div>
+        <ul>
+          <li>LCA of agri-food, seaweed, livestock &amp; silvopastoral systems</li>
+          <li>Absolute sustainability vs. planetary boundaries</li>
+          <li>Harmonizing soil C &amp; N₂O across models &amp; emission factors</li>
+        </ul>
+      </div>
+      <div class="theme reveal d2">
+        <div class="ticon"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/></svg></div>
+        <div class="num">THEME 03</div>
+        <h3>Nutrient Cycling &amp; GHG Emissions</h3>
+        <div class="hook">Closing N, P, and C loops without losing yield.</div>
+        <ul>
+          <li>Nutrient management for stable yields <em>and</em> carbon storage</li>
+          <li>N₂O, CH₄ &amp; ammonia under elevated CO₂ and warming</li>
+          <li>Nutrient leaching &amp; microbe-mediated mineralization</li>
+        </ul>
+      </div>
+      <div class="theme reveal d1">
+        <div class="ticon"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div>
+        <div class="num">THEME 04</div>
+        <h3>Circular Bioeconomy &amp; By-Product Valorization</h3>
+        <div class="hook">Turning waste streams into low-impact inputs.</div>
+        <ul>
+          <li>Seaweed-based biostimulants &amp; feed (EU BlueBio)</li>
+          <li>Agri-food by-products &amp; organic amendments</li>
+          <li>Eco-compensation &amp; cost-benefit of circular food-waste pathways</li>
+        </ul>
+      </div>
+      <div class="theme reveal d2">
+        <div class="ticon"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <div class="num">THEME 05</div>
+        <h3>Safe &amp; Sustainable by Design</h3>
+        <div class="hook">Building the method bridge EU policy is asking for.</div>
+        <ul>
+          <li>Integrating LCA with chemical risk assessment (SSbD)</li>
+          <li>Methods, barriers &amp; future directions (<em>EST</em>, under review)</li>
+          <li>Translating methods into deliverables &amp; policy guidance</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PUBLICATIONS -->
+<section id="publications">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Selected work</div>
+      <h2>Publications</h2>
+      <p class="lead">Curated for impact, not completeness. Full list on Google Scholar.</p>
+    </div>
+
+    <div class="pub-group reveal">
+      <h4><span class="gn">Flagship</span> High-visibility <span class="gd"></span></h4>
+      <div class="pub">Waqas, M.A., et al. (2025). Methods for quantifying and incorporating biomass carbon sequestration by trees in life cycle assessments. <span class="venue">International Journal of Life Cycle Assessment.</span> <a href="https://doi.org/10.1007/s11367-025-02549-1">doi.org/10.1007/s11367-025-02549-1</a></div>
+      <div class="pub">Waqas, M.A., Hashemi, F., Mogensen, L., Knudsen, M.T. (2024). Environmental performance of seaweed cultivation and use in different industries. <span class="venue">Sustainable Production and Consumption</span>, 48: 123–142.</div>
+      <div class="pub">Waqas, M.A. (2022). Pakistan's floods flow from climate injustice. <span class="venue">Science</span>, 378(6619): 482–482.</div>
+    </div>
+
+    <div class="pub-group reveal">
+      <h4><span class="gn">Method</span> Harmonization leadership <span class="gd"></span></h4>
+      <div class="pub">Waqas, M.A., Dragsdahl, A.L.S.T., Olsen, S.I. (2026). Harmonizing life cycle and risk assessment for safe and sustainable by design: methods, barriers, and future directions. <span class="venue">Environmental Science &amp; Technology</span> <span class="tag">under review</span></div>
+      <div class="pub">Goglio, P., … Waqas, M.A., et al. (2025). Harmonizing soil carbon simulation models, emission factors and direct measurements used in LCA of agricultural systems. <span class="venue">Agricultural Systems</span>, 227: 104361.</div>
+      <div class="pub">Goglio, P., … Waqas, M.A., et al. (2024). Harmonizing methods to account for soil nitrous oxide emissions in LCA of agricultural systems. <span class="venue">Agricultural Systems</span>, 219: 104015.</div>
+    </div>
+
+    <div class="pub-group reveal">
+      <h4><span class="gn">Soil &amp; nutrient</span> Carbon science <span class="gd"></span></h4>
+      <div class="pub">Waqas, M.A., Li, Y., Lal, R., et al. (2020). When does nutrient management sequester more carbon in soils and produce high and stable grain yields in China? <span class="venue">Land Degradation &amp; Development</span>, 31(15): 1926–1941.</div>
+      <div class="pub">Waqas, M.A., Smith, P., Wang, X., et al. (2020). The influence of nutrient management on soil organic carbon storage, crop production, and yield stability varies under different climates. <span class="venue">Journal of Cleaner Production</span>, 268: 121922.</div>
+      <div class="pub">Waqas, M.A., Ashraf, M.N., Ahmed, W., et al. (2021). Long-term warming and elevated CO₂ increase ammonia-oxidizing microbial communities and accelerate nitrification in paddy soil. <span class="venue">Applied Soil Ecology</span>, 166: 104063.</div>
+      <div class="pub">Zhu, Y., Waqas, M.A., et al. (2018). Large-scale farming operations are win-win for grain production, soil carbon storage and mitigation of greenhouse gases. <span class="venue">Journal of Cleaner Production</span>, 172: 2143–2152.</div>
+    </div>
+
+    <a class="btn btn-dark reveal" href="https://scholar.google.com/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+      See all 44+ publications on Google Scholar →
+    </a>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Funded research</div>
+      <h2>Projects &amp; Grants</h2>
+      <p class="lead">EU-funded, interdisciplinary, and delivery-focused — as PI, work-package lead, and consortium partner.</p>
+    </div>
+    <div class="tablewrap reveal">
+      <table>
+        <thead>
+          <tr><th>Project</th><th>Programme</th><th>Role</th><th>Contribution</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>CheMatSustain</b></td><td>Horizon Europe</td><td><span class="role-pi">Operational Lead</span></td><td>Proposal development; coordinating WP6 — sustainability assessment</td></tr>
+          <tr><td><b>BlueBio</b></td><td>EU ERA-NET</td><td><span class="role-pi">Work Package Lead</span></td><td>Led environmental impact modeling of seaweed biostimulants &amp; feed; coordinated industry partners</td></tr>
+          <tr><td><b>MIXED</b></td><td>Horizon 2020</td><td><span class="role-rs">Researcher</span></td><td>Developed method to evaluate agroforestry carbon sequestration in LCA</td></tr>
+          <tr><td><b>PATHWAYS</b></td><td>Horizon Europe</td><td><span class="role-rs">Researcher</span></td><td>Impact modeling &amp; LCA harmonization for soil carbon and emissions</td></tr>
+          <tr><td><b>CIRCASA</b></td><td>H2020 Coordination</td><td><span class="role-rs">Researcher</span></td><td>Long-term soil carbon &amp; yield experiments; stakeholder mapping</td></tr>
+          <tr><td><b>Deforestation-free supply chains</b></td><td>Danish Ministry (FVM)</td><td><span class="role-rs">Researcher</span></td><td>LCA-based monitoring of responsible coffee, cocoa &amp; rubber sourcing</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="grant-note reveal d1">
+      <span class="gi"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></span>
+      <span><b>Grant-writing strengths:</b> I write WP design, impact pathways, dissemination plans, budget justification, and stakeholder-engagement sections — and I know the machinery: Funding &amp; Tenders Portal, Horizon Dashboard, reporting, and deliverables.</span>
+    </div>
+  </div>
+</section>
+
+<!-- COLLABORATE -->
+<section id="collaborate" class="collab">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Let's work together</div>
+      <h2>Collaborate With Me</h2>
+      <p class="lead">I'm actively building new collaborations — and I'm a partner who delivers. A co-author who can model <em>and</em> defend the numbers, a work-package lead for your next Horizon proposal, or a sustainability expert who speaks both science and policy. Let's talk.</p>
+    </div>
+
+    <div class="collab-cols">
+      <div class="reveal">
+        <h4>I'm looking for</h4>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Manuscript collaborations — LCA, soil carbon, nutrient cycling, circular bioeconomy</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>EU / Horizon Europe consortia — as WP lead or partner</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Interdisciplinary research bridging field, model &amp; policy</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>PhD / MSc co-supervision &amp; method-development partnerships</li>
+        </ul>
+      </div>
+      <div class="reveal d1">
+        <h4>Themes I can lead or join</h4>
+        <div class="theme-chips">
+          <span class="chip">Soil carbon &amp; climate mitigation</span>
+          <span class="chip">LCA &amp; absolute sustainability</span>
+          <span class="chip">Circular bioeconomy</span>
+          <span class="chip">Safe &amp; Sustainable by Design</span>
+          <span class="chip">Method harmonization (C &amp; N₂O)</span>
+          <span class="chip">Nutrient mgmt &amp; GHG mitigation</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="why reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+      <span><b>Why partner with me:</b> I lead work packages, coordinate industry stakeholders, and turn results into deliverables and policy briefs — reliably and on time. I make consortia stronger on both the science and the reporting.</span>
+    </div>
+
+    <a class="btn btn-primary reveal" href="#contact">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      Email me to start a collaboration →
+    </a>
+  </div>
+</section>
+
+<!-- CAREER -->
+<section id="career">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Academic profile</div>
+      <h2>Career &amp; Teaching</h2>
+    </div>
+    <div class="career-grid">
+      <div class="block reveal">
+        <h4><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>Trajectory</h4>
+        <ul class="timeline">
+          <li><span class="yr">2025–present</span><span class="ti">Postdoctoral Researcher</span><span class="pl">DTU Sustain, Technical University of Denmark</span></li>
+          <li><span class="yr">2021–2024</span><span class="ti">Postdoctoral Researcher</span><span class="pl">Aarhus University, Denmark</span></li>
+          <li><span class="yr">2017–2021</span><span class="ti">PhD Researcher</span><span class="pl">Chinese Academy of Agricultural Sciences, Beijing</span></li>
+          <li><span class="yr">2013–2016</span><span class="ti">R&amp;D &amp; agronomy roles</span><span class="pl">Pakistan (industry + field research)</span></li>
+        </ul>
+      </div>
+      <div class="reveal d1">
+        <div class="block" style="margin-bottom:32px">
+          <h4><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>Teaching &amp; mentorship</h4>
+          <ul>
+            <li>LCA to design a sustainable future for agricultural systems — NUST, Pakistan</li>
+            <li>Sustainability modelling in the context of planetary boundaries — TA, DTU</li>
+            <li>Global crop production — Aarhus University</li>
+            <li>Carbon sequestration in cropland to mitigate climate change — UAF, Pakistan</li>
+          </ul>
+        </div>
+        <div class="block" style="margin-bottom:32px">
+          <h4><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>Leadership signals</h4>
+          <ul>
+            <li><b>Keynote speaker</b>, ICoDT2 Conference, NUST (2025)</li>
+            <li>Operational lead &amp; work-package leader on EU projects</li>
+            <li>Method-harmonization author across European consortia</li>
+            <li>Invited talks at LCA, soil-carbon &amp; seaweed conferences (Barcelona, Venice, Nordic Seaweed)</li>
+          </ul>
+        </div>
+        <div class="block">
+          <h4><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><path d="M8.21 13.89L7 23l5-3 5 3-1.21-9.12"/></svg>Selected awards</h4>
+          <ul>
+            <li>DTU Postdoctoral Fellowship (2024) · Aarhus Postdoctoral Fellowship (2021)</li>
+            <li>Outstanding Graduate Award (2021) · Beijing Govt. Award for Excellent Researchers (2020)</li>
+            <li>GSCAAS International PhD Fellowship (2017)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRY -->
+<section id="industry" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">For industry &amp; policy</div>
+      <h2>Industry &amp; Consulting</h2>
+      <p class="lead">I help organizations measure, reduce, and credibly communicate environmental impact — translating research-grade methods into decisions your team can defend to regulators, customers, and investors.</p>
+    </div>
+    <div class="ind-grid">
+      <div class="ind-card reveal">
+        <h4><span class="ii"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>Who I work with</h4>
+        <ul>
+          <li><b>Agri-food companies</b> — product carbon footprints, soil-carbon claims, sustainable sourcing</li>
+          <li><b>Sustainability &amp; LCA consultancies</b> — method development, model harmonization, peer-review-ready studies</li>
+          <li><b>Policy organizations &amp; ministries</b> — evidence synthesis, policy briefs, deforestation-free monitoring (delivered for the Danish Ministry of Food, Agriculture &amp; Fisheries)</li>
+        </ul>
+      </div>
+      <div class="ind-card reveal d1">
+        <h4><span class="ii"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7h-9M14 17H5M17 17a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM7 13a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg></span>What I deliver</h4>
+        <ul>
+          <li>Product &amp; organizational carbon footprinting (ISO-aligned; trained at University of Bordeaux)</li>
+          <li>LCA studies in SimaPro / openLCA with ecoinvent &amp; Agri-footprint</li>
+          <li>Soil &amp; biomass carbon accounting and MRV method design</li>
+          <li>Safe &amp; Sustainable by Design assessments combining LCA and risk</li>
+          <li>Stakeholder facilitation across NGOs, policymakers &amp; industry</li>
+        </ul>
+      </div>
+    </div>
+    <div style="margin-top:30px" class="reveal"><a class="btn btn-dark" href="#contact">Discuss a project →</a></div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Toolbox</div>
+      <h2>Skills &amp; Tools</h2>
+    </div>
+    <div class="skill-grid">
+      <div class="skill-cluster reveal"><h4><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>LCA &amp; sustainability</h4><div class="pills"><span class="pill">SimaPro</span><span class="pill">openLCA</span><span class="pill">Planetary boundaries</span><span class="pill">SSbD (LCA + risk)</span></div></div>
+      <div class="skill-cluster reveal d1"><h4><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"/></svg>Databases</h4><div class="pills"><span class="pill">ecoinvent</span><span class="pill">Agri-footprint</span><span class="pill">GHG Protocol</span></div></div>
+      <div class="skill-cluster reveal d2"><h4><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg>Carbon &amp; soil modeling</h4><div class="pills"><span class="pill">CO2FIX</span><span class="pill">Yield-SAFE</span><span class="pill">IPCC methods</span><span class="pill">Biogenic C accounting</span></div></div>
+      <div class="skill-cluster reveal"><h4><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>Data &amp; statistics</h4><div class="pills"><span class="pill">R</span><span class="pill">Python</span><span class="pill">Meta-analysis</span><span class="pill">Big-data mgmt</span></div></div>
+      <div class="skill-cluster reveal d1"><h4><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.31M14 9.3V1.99M8.5 2h7M14 9.3a6.5 6.5 0 1 1-4 0M5.58 16.5h12.85"/></svg>Experimental</h4><div class="pills"><span class="pill">Field &amp; lab design</span><span class="pill">FACE experiments</span><span class="pill">Soil health indicators</span></div></div>
+      <div class="skill-cluster reveal d2"><h4><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Communication &amp; EU craft</h4><div class="pills"><span class="pill">Scientific writing</span><span class="pill">Data viz</span><span class="pill">Policy briefs</span><span class="pill">WP design</span><span class="pill">Horizon Dashboard</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow" style="justify-content:center">Get in touch</div>
+      <h2>Let's build the sustainability evidence that matters.</h2>
+      <p>Open to manuscript collaborations, EU consortia, and industry projects in LCA, soil carbon, and circular bioeconomy.</p>
+      <div class="contact-links">
+        <a class="btn btn-primary" href="mailto:mahwa@dtu.dk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          mahwa@dtu.dk
+        </a>
+        <a class="btn btn-ghost" href="https://scholar.google.com/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          Google Scholar
+        </a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+      </div>
+      <div class="meta">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        DTU Sustain · Technical University of Denmark
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © <span id="yr"></span> <b>Muhammad Ahmed Waqas, PhD</b> · Sustainability Science · LCA · Soil &amp; Carbon Systems
+</footer>
+
+<script>
+  // Year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Close mobile menu on link click
+  document.querySelectorAll('#navlinks a').forEach(function(a){
+    a.addEventListener('click', function(){ document.getElementById('navlinks').classList.remove('open'); });
+  });
+
+  // Nav shadow + scroll progress
+  var nav = document.getElementById('nav');
+  var bar = document.getElementById('progress');
+  function onScroll(){
+    var st = window.scrollY || document.documentElement.scrollTop;
+    nav.classList.toggle('scrolled', st > 8);
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.width = (h > 0 ? (st / h) * 100 : 0) + '%';
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Scroll reveal
+  if ('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  // Animated stat counters
+  function animateCount(el){
+    var target = parseFloat(el.getAttribute('data-count'));
+    var prefix = el.getAttribute('data-prefix') || '';
+    var suffix = el.getAttribute('data-suffix') || '';
+    var dur = 1400, start = null;
+    function fmt(n){ return n >= 1000 ? n.toLocaleString('en-US') : String(n); }
+    function step(ts){
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      var val = Math.round(target * eased);
+      el.textContent = prefix + fmt(val) + suffix;
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  var counters = document.querySelectorAll('.n[data-count]');
+  if ('IntersectionObserver' in window && !reduce){
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting){ animateCount(e.target); cio.unobserve(e.target); }
+      });
+    }, {threshold:0.6});
+    counters.forEach(function(el){ cio.observe(el); });
+  }
+</script>
+</body>
+</html>
