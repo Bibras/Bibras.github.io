@@ -162,9 +162,19 @@
 
   /* TRUST / STATS */
   .trust-bar{position:relative;z-index:2;background:rgba(8,28,22,.55);border-top:1px solid rgba(255,255,255,.1);margin-top:72px;backdrop-filter:blur(4px)}
-  .trust-inner{max-width:var(--maxw);margin:0 auto;padding:26px 28px;display:grid;grid-template-columns:repeat(6,1fr);gap:18px;text-align:center}
+  .trust-inner-wrap{max-width:var(--maxw);margin:0 auto;padding:24px 28px 28px}
+  .trust-head{text-align:center;margin-bottom:20px}
+  .sync-badge{display:inline-flex;align-items:center;gap:9px;padding:7px 16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:30px;font-size:.78rem;color:#CDE3DA;font-weight:500}
+  .sync-badge .sync-date{color:var(--accent-soft);font-weight:600}
+  .live-dot{width:9px;height:9px;border-radius:50%;background:#4FD39A;flex:none;box-shadow:0 0 0 0 rgba(79,211,154,.6);animation:livepulse 2.2s ease-out infinite}
+  @keyframes livepulse{0%{box-shadow:0 0 0 0 rgba(79,211,154,.55)}70%{box-shadow:0 0 0 9px rgba(79,211,154,0)}100%{box-shadow:0 0 0 0 rgba(79,211,154,0)}}
+  .trust-inner{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;text-align:center}
   .stat .n{font-family:'Crimson Pro',serif;font-size:1.9rem;font-weight:700;color:#fff;line-height:1}
   .stat .n b{color:var(--accent-soft);font-weight:700}
+  .stat .n-live{background:linear-gradient(100deg,#ffffff 28%,var(--accent-soft) 50%,#ffffff 72%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:var(--accent-soft);animation:sheen 5.5s linear infinite}
+  @keyframes sheen{to{background-position:-220% center}}
+  .stat.live-stat{position:relative}
+  .stat.live-stat .l{color:#BFE0D2}
   .stat .l{color:#A9CDBF;font-size:.78rem;font-weight:500;margin-top:6px;letter-spacing:.02em}
 
   /* SECTION HEADERS */
@@ -353,6 +363,8 @@
     *{scroll-behavior:auto !important}
     .reveal{opacity:1 !important;transform:none !important;transition:none !important}
     .theme:hover,.ind-card:hover,.skill-cluster:hover,.pub:hover,.btn:hover,.chip:hover{transform:none !important}
+    .stat .n-live{animation:none !important;-webkit-text-fill-color:var(--accent-soft);color:var(--accent-soft)}
+    .live-dot{animation:none !important}
   }
 </style>
 </head>
@@ -410,13 +422,18 @@
     </div>
   </div>
   <div class="trust-bar">
-    <div class="trust-inner">
-      <div class="stat reveal"><div class="n" data-count="2200" data-prefix="~">~2,200</div><div class="l">Citations</div></div>
-      <div class="stat reveal d1"><div class="n" data-count="23" data-prefix="h-">h-23</div><div class="l">h-index</div></div>
-      <div class="stat reveal d2"><div class="n" data-count="33" data-prefix="i10-">i10-33</div><div class="l">i10-index</div></div>
-      <div class="stat reveal d3"><div class="n" data-count="44" data-suffix="+">44+</div><div class="l">Peer-reviewed papers</div></div>
-      <div class="stat reveal d4"><div class="n" data-count="6">6</div><div class="l">EU projects</div></div>
-      <div class="stat reveal d4"><div class="n">WP6</div><div class="l">Operational lead</div></div>
+    <div class="trust-inner-wrap">
+      <div class="trust-head reveal">
+        <span class="sync-badge"><span class="live-dot"></span>Live metrics · auto-synced monthly from Google Scholar<span class="sync-date" id="stat-updated"></span></span>
+      </div>
+      <div class="trust-inner">
+        <div class="stat live-stat reveal"><div class="n n-live" id="stat-citations" data-count="2200">2,200</div><div class="l">Citations</div></div>
+        <div class="stat live-stat reveal d1"><div class="n n-live" id="stat-hindex" data-count="23">23</div><div class="l">h-index</div></div>
+        <div class="stat live-stat reveal d2"><div class="n n-live" id="stat-i10" data-count="33">33</div><div class="l">i10-index</div></div>
+        <div class="stat reveal d3"><div class="n" data-count="44" data-suffix="+">44+</div><div class="l">Peer-reviewed papers</div></div>
+        <div class="stat reveal d4"><div class="n" data-count="6">6</div><div class="l">EU projects</div></div>
+        <div class="stat reveal d4"><div class="n">WP6</div><div class="l">Operational lead</div></div>
+      </div>
     </div>
   </div>
 </header>
@@ -820,31 +837,65 @@
   }
 
   // Animated stat counters
+  function fmtNum(n){ return n >= 1000 ? n.toLocaleString('en-US') : String(n); }
   function animateCount(el){
     var target = parseFloat(el.getAttribute('data-count'));
     var prefix = el.getAttribute('data-prefix') || '';
     var suffix = el.getAttribute('data-suffix') || '';
-    var dur = 1400, start = null;
-    function fmt(n){ return n >= 1000 ? n.toLocaleString('en-US') : String(n); }
+    var dur = 1600, start = null;
     function step(ts){
       if (!start) start = ts;
       var p = Math.min((ts - start) / dur, 1);
       var eased = 1 - Math.pow(1 - p, 3);
       var val = Math.round(target * eased);
-      el.textContent = prefix + fmt(val) + suffix;
+      el.textContent = prefix + fmtNum(val) + suffix;
       if (p < 1) requestAnimationFrame(step);
     }
     requestAnimationFrame(step);
   }
-  var counters = document.querySelectorAll('.n[data-count]');
-  if ('IntersectionObserver' in window && !reduce){
-    var cio = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if (e.isIntersecting){ animateCount(e.target); cio.unobserve(e.target); }
+  function initCounters(){
+    var counters = document.querySelectorAll('.n[data-count]');
+    if ('IntersectionObserver' in window && !reduce){
+      var cio = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if (e.isIntersecting){ animateCount(e.target); cio.unobserve(e.target); }
+        });
+      }, {threshold:0.6});
+      counters.forEach(function(el){ cio.observe(el); });
+    } else {
+      counters.forEach(function(el){
+        var pfx = el.getAttribute('data-prefix') || '', sfx = el.getAttribute('data-suffix') || '';
+        el.textContent = pfx + fmtNum(parseFloat(el.getAttribute('data-count'))) + sfx;
       });
-    }, {threshold:0.6});
-    counters.forEach(function(el){ cio.observe(el); });
+    }
   }
+
+  // Live Google Scholar metrics (auto-synced monthly via GitHub Actions -> scholar-stats.json)
+  function setLive(id, val){
+    if (val == null || isNaN(val)) return;
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.setAttribute('data-count', val);
+    el.textContent = fmtNum(val);
+  }
+  function fmtMonth(iso){
+    var d = new Date(iso + 'T00:00:00');
+    if (isNaN(d)) return '';
+    return d.toLocaleDateString('en-US', {month:'short', year:'numeric'});
+  }
+  fetch('scholar-stats.json', {cache:'no-store'})
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(d){
+      if (d){
+        setLive('stat-citations', d.citations);
+        setLive('stat-hindex', d.hindex);
+        setLive('stat-i10', d.i10index);
+        var u = document.getElementById('stat-updated');
+        if (u && d.updated){ var m = fmtMonth(d.updated); if (m) u.textContent = ' · updated ' + m; }
+      }
+    })
+    .catch(function(){})
+    .finally(initCounters);
 </script>
 </body>
 </html>
