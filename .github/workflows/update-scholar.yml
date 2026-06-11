@@ -26,6 +26,8 @@ jobs:
           python-version: "3.12"
 
       - name: Fetch Scholar metrics
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
         run: python .github/scripts/update_scholar.py
 
       - name: Commit changes if metrics updated
